@@ -5,9 +5,8 @@ import path from "path";
 // https://vitejs.dev/config/
 export default defineConfig({
   server: {
-    host: true,
-    port: 30000,
-    strictPort: true
+    host: "::",
+    port: 8080,
   },
   plugins: [
     react(),
